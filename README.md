@@ -3,7 +3,7 @@
 This repository contains my personal solutions to the [**Full Stack Open**](https://fullstackopen.com/en/) course exercises. **Full Stack Open** is a free online web development course created by the University of Helsinki. I will be updating this repo as I progress through the course, part by part.
 
 ## Deployments
-- Part 7: [**Blogs App**](https://fso-blog-app.vercel.app/) (Use for authentication Login: `harrypotter`, Password: `sekret`)
+- Part 7: [**Blogs App**](https://fso-blog-app.vercel.app/)
 - Part 3: [**Phonebook**](https://phonebook-full-stack-open-gkc1.onrender.com)
 
 ## Repository Structure
@@ -17,7 +17,7 @@ All exercises and progress are tracked using a GitHub **Projects** board on this
 
 ## Development Workflow
 
-To simulate a professional development workflow, all code goes into the `main` branch via Pull Requests. I do **not** commit directly to the main branch. Instead, for each exercise or feature, a dedicated feature branch is created and worked on. Once the solution is ready, it is merged into `main` through a PR (pull request), allowing for code review and maintaining a clean Git history.
+To simulate a professional development workflow, all code goes into the `main` branch via Pull Requests (with some exclusions :D). I am trying not to commit directly to the main branch. Instead, for each exercise or feature, a dedicated feature branch is created and worked on. Once the solution is ready, it is merged into `main` through a PR (pull request), allowing for code review and maintaining a clean Git history.
 
 ## Naming Conventions
 
@@ -26,19 +26,19 @@ For consistency, the following naming conventions are followed in this project:
 ### Branches
 
 ```
-part-0/task-0.4-new-note-diagram
+part-1/task-1.1
 ```
 
 ### Commit messages
 
 ```
-part-0/task-0.4: add: new note diagram
+part-1/task-1.1: add: Course Information, step 1
 ```
 
 ### Pull Request titles
 
 ```
-Part-0/Task-0.4: Add Mermaid sequence diagram for new note creation
+Part-1/Task-1.1: Course Information mini project, step 1
 ```
 
 This naming scheme makes it easy to see which part and exercise a commit or branch relates to, and it mirrors a real-world workflow where feature branches and PRs correspond to specific tasks or issue tickets.
