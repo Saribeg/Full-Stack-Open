@@ -1,12 +1,10 @@
-name: Periodic health check for pokedex
+name: Manual health check for pokedex
 
 on:
-  schedule:
-    - cron: "0 3 * * *"
   workflow_dispatch:
 
 jobs:
-  periodic-health-check:
+  health-check:
     runs-on: ubuntu-latest
     steps:
       - name: Check the pokedex app
